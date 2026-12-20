@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1076 756" width="1076" height="756" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>La carte des Actions Publiques</title>
+<rect width="1076" height="756" fill="#f2eee7"/>
+<text x="34" y="44" font-size="20" font-weight="700" fill="#1b1530">La carte des Actions Publiques</text>
+<text transform="translate(22 131.0) rotate(-90)" text-anchor="middle" font-size="13" fill="#55546b">planifier</text>
+<text transform="translate(22 305.0) rotate(-90)" text-anchor="middle" font-size="13" fill="#55546b">projeter</text>
+<text transform="translate(22 461.0) rotate(-90)" text-anchor="middle" font-size="13" fill="#55546b">gérer</text>
+<text transform="translate(22 617.0) rotate(-90)" text-anchor="middle" font-size="13" fill="#55546b">réparer</text>
+<text x="159.0" y="712" text-anchor="middle" font-size="13" fill="#55546b">citoyen</text>
+<text x="415.0" y="712" text-anchor="middle" font-size="13" fill="#55546b">cité</text>
+<text x="689.0" y="712" text-anchor="middle" font-size="13" fill="#55546b">territoire</text>
+<text x="945.0" y="712" text-anchor="middle" font-size="13" fill="#55546b">nation</text>
+<rect x="34" y="56" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="43" y="80" font-size="16" font-weight="700" fill="#1b1530">Transmettre</text>
+<text x="43" y="98" font-size="11" fill="#55546b">l'école, ce qu'on lègue</text>
+<line x1="43" y1="124" x2="275" y2="124" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="145" x2="275" y2="145" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="166" x2="275" y2="166" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="187" x2="275" y2="187" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="290" y="56" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="299" y="80" font-size="16" font-weight="700" fill="#1b1530">Cultiver</text>
+<text x="299" y="98" font-size="11" fill="#55546b">la culture commune, ce qui dure</text>
+<line x1="299" y1="124" x2="531" y2="124" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="145" x2="531" y2="145" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="166" x2="531" y2="166" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="187" x2="531" y2="187" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="564" y="56" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="573" y="80" font-size="16" font-weight="700" fill="#1b1530">Régénérer</text>
+<text x="573" y="98" font-size="11" fill="#55546b">climat, sols, eau, trente ans</text>
+<line x1="573" y1="124" x2="805" y2="124" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="145" x2="805" y2="145" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="166" x2="805" y2="166" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="187" x2="805" y2="187" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="820" y="56" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="829" y="80" font-size="16" font-weight="700" fill="#1b1530">Fonder</text>
+<text x="829" y="98" font-size="11" fill="#55546b">le récit, les institutions, le pays</text>
+<line x1="829" y1="124" x2="1061" y2="124" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="145" x2="1061" y2="145" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="166" x2="1061" y2="166" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="187" x2="1061" y2="187" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="34" y="230" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="43" y="254" font-size="16" font-weight="700" fill="#1b1530">Émanciper</text>
+<text x="43" y="272" font-size="11" fill="#55546b">parcours, formation, autonomie</text>
+<line x1="43" y1="298" x2="275" y2="298" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="319" x2="275" y2="319" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="340" x2="275" y2="340" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="361" x2="275" y2="361" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="290" y="230" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="299" y="254" font-size="16" font-weight="700" fill="#1b1530">Fédérer</text>
+<text x="299" y="272" font-size="11" fill="#55546b">projets collectifs, mobilisation</text>
+<line x1="299" y1="298" x2="531" y2="298" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="319" x2="531" y2="319" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="340" x2="531" y2="340" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="361" x2="531" y2="361" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="564" y="230" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="573" y="254" font-size="16" font-weight="700" fill="#1b1530">Développer</text>
+<text x="573" y="272" font-size="11" fill="#55546b">projet de territoire, mandat</text>
+<line x1="573" y1="298" x2="805" y2="298" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="319" x2="805" y2="319" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="340" x2="805" y2="340" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="361" x2="805" y2="361" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="820" y="230" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="829" y="254" font-size="16" font-weight="700" fill="#1b1530">Réformer</text>
+<text x="829" y="272" font-size="11" fill="#55546b">la loi, la réforme, le programme</text>
+<line x1="829" y1="298" x2="1061" y2="298" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="319" x2="1061" y2="319" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="340" x2="1061" y2="340" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="361" x2="1061" y2="361" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="34" y="386" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="43" y="410" font-size="16" font-weight="700" fill="#1b1530">Assurer</text>
+<text x="43" y="428" font-size="11" fill="#55546b">services du quotidien, guichet</text>
+<line x1="43" y1="454" x2="275" y2="454" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="475" x2="275" y2="475" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="496" x2="275" y2="496" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="517" x2="275" y2="517" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="290" y="386" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="299" y="410" font-size="16" font-weight="700" fill="#1b1530">Réguler</text>
+<text x="299" y="428" font-size="11" fill="#55546b">vivre ensemble, espace public</text>
+<line x1="299" y1="454" x2="531" y2="454" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="475" x2="531" y2="475" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="496" x2="531" y2="496" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="517" x2="531" y2="517" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="564" y="386" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="573" y="410" font-size="16" font-weight="700" fill="#1b1530">Administrer</text>
+<text x="573" y="428" font-size="11" fill="#55546b">budgets, compétences, équipements</text>
+<line x1="573" y1="454" x2="805" y2="454" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="475" x2="805" y2="475" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="496" x2="805" y2="496" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="517" x2="805" y2="517" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="820" y="386" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="829" y="410" font-size="16" font-weight="700" fill="#1b1530">Garantir</text>
+<text x="829" y="428" font-size="11" fill="#55546b">régalien, continuité de l'État</text>
+<line x1="829" y1="454" x2="1061" y2="454" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="475" x2="1061" y2="475" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="496" x2="1061" y2="496" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="517" x2="1061" y2="517" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="34" y="542" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="43" y="566" font-size="16" font-weight="700" fill="#1b1530">Secourir</text>
+<text x="43" y="584" font-size="11" fill="#55546b">urgence sociale, vie chère</text>
+<line x1="43" y1="610" x2="275" y2="610" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="631" x2="275" y2="631" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="652" x2="275" y2="652" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="43" y1="673" x2="275" y2="673" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="290" y="542" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="299" y="566" font-size="16" font-weight="700" fill="#1b1530">Réconcilier</text>
+<text x="299" y="584" font-size="11" fill="#55546b">le lien abîmé, la confiance</text>
+<line x1="299" y1="610" x2="531" y2="610" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="631" x2="531" y2="631" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="652" x2="531" y2="652" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="299" y1="673" x2="531" y2="673" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="564" y="542" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="573" y="566" font-size="16" font-weight="700" fill="#1b1530">Réhabiliter</text>
+<text x="573" y="584" font-size="11" fill="#55546b">friches, déserts, dette locale</text>
+<line x1="573" y1="610" x2="805" y2="610" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="631" x2="805" y2="631" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="652" x2="805" y2="652" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="573" y1="673" x2="805" y2="673" stroke="#1b1530" stroke-opacity=".15"/>
+<rect x="820" y="542" width="250" height="150" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".55"/>
+<text x="829" y="566" font-size="16" font-weight="700" fill="#1b1530">Reconnaître</text>
+<text x="829" y="584" font-size="11" fill="#55546b">la faute, la mémoire, la dette</text>
+<line x1="829" y1="610" x2="1061" y2="610" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="631" x2="1061" y2="631" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="652" x2="1061" y2="652" stroke="#1b1530" stroke-opacity=".15"/>
+<line x1="829" y1="673" x2="1061" y2="673" stroke="#1b1530" stroke-opacity=".15"/>
+<path d="M552.0 52V696M30 218.0H1074" stroke="#1b1530" stroke-opacity=".6" stroke-width="1.4" stroke-dasharray="5 4" fill="none"/>
+<text x="558.0" y="48" font-size="10" fill="#55546b">seuil de l'institution</text>
+<text x="1070" y="213.0" text-anchor="end" font-size="10" fill="#55546b">seuil de génération</text>
+<text x="34" y="742" font-size="10" fill="#55546b">La carte des Actions Publiques, Anuhi Lou, studio.shaper.school/SEB. CC BY-NC 4.0. Une mesure se pose dans le cadran où elle agit, pas dans celui où elle se justifie.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNWNmZGZmYi05MGQ5LTQ5MjQtOGRkYi1kNzc0ZjQ4Y2MwZjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFN5rRqMwoggQ6PKO39f3kMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMWY0YmJhOC04ZGEzLTQwMzEtYWJmYy1iMmJmM2FhNjY1NzRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoxvRq/mDJDyX10ZFz7S6hvwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggj77q9cct+tlSTSRug/Ob1x6KFC/kaqaRwgIg5l1vfzekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBelPsskjDYcInfeVupB3IEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPXMdFlkka1aDDZSriugvjgl0FLW5osUOwi4ake99oMAZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS5iZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE1Y2ZkZmZiLTkwZDktNDkyNC04ZGRiLWQ3NzRmNDhjYzBmOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZiMmIzYzM4LTFkZDQtNGUwNi04ZjRhLTQ2ZDM0ZjE1OWU4NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCPvur1xy362VJNJG6D85vXHooUL+RqppHCAiDmXW9/N6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggYzN2SJbeVeZCFP8aMowuQLceWsZbEXFCtb+16ngHuomiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWxrAa+fLUoixUexqfZDcrQN8XP7jbdSXXdQQHYYP/dB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCPXohXme3knvh+VLCUZv0ieRCLWUeUBvlcfi+Z9eBEU47Rvaly7HC6v+ydu/uCvOJyp+ZuhwioQ67fUQYcftyU=</c2pa:manifest></metadata></svg>

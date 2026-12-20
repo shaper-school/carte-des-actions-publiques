@@ -1,0 +1,17 @@
+cadran,verbe,temps,rayon,zone,mesures,niveau,nom_du_niveau
+Tr,Transmettre,planifier,citoyen,Transmission,0,0,vide
+Cu,Cultiver,planifier,cité,Transmission,0,0,vide
+Re,Régénérer,planifier,territoire,Ambition,0,0,vide
+Fo,Fonder,planifier,nation,Ambition,0,0,vide
+Em,Émanciper,projeter,citoyen,Transmission,0,0,vide
+Fe,Fédérer,projeter,cité,Transmission,1,1,présent
+De,Développer,projeter,territoire,Ambition,1,1,présent
+Rf,Réformer,projeter,nation,Ambition,0,0,vide
+As,Assurer,gérer,citoyen,Proximité,1,1,présent
+Rg,Réguler,gérer,cité,Proximité,0,0,vide
+Ad,Administrer,gérer,territoire,Régalien et administration,1,1,présent
+Ga,Garantir,gérer,nation,Régalien et administration,0,0,vide
+Se,Secourir,réparer,citoyen,Proximité,0,0,vide
+Rc,Réconcilier,réparer,cité,Proximité,0,0,vide
+Rh,Réhabiliter,réparer,territoire,Régalien et administration,1,2,nourri
+Rn,Reconnaître,réparer,nation,Régalien et administration,0,0,vide

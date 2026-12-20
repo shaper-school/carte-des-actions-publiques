@@ -1,0 +1,343 @@
+{
+  "titre": "La carte des Actions Publiques",
+  "code": "SEB",
+  "autrice": "Anuhi Lou",
+  "version": "0.1",
+  "date": "2026-12-20",
+  "licence": "CC BY-NC 4.0",
+  "source": "https://studio.shaper.school/SEB",
+  "temps": [
+    {
+      "nom": "planifier",
+      "definition": "pour les générations suivantes"
+    },
+    {
+      "nom": "projeter",
+      "definition": "trois à cinq ans, le mandat"
+    },
+    {
+      "nom": "gérer",
+      "definition": "faire tourner, le présent"
+    },
+    {
+      "nom": "réparer",
+      "definition": "ce qui est cassé, dû, injuste"
+    }
+  ],
+  "rayons": [
+    {
+      "nom": "citoyen",
+      "definition": "l'individu, la famille"
+    },
+    {
+      "nom": "cité",
+      "definition": "les communautés, le bien commun"
+    },
+    {
+      "nom": "territoire",
+      "definition": "régions et villes"
+    },
+    {
+      "nom": "nation",
+      "definition": "le récit national, le projet de vie"
+    }
+  ],
+  "seuils": {
+    "generation": {
+      "nom": "seuil de génération",
+      "place": "entre projeter et planifier",
+      "definition": "agir pour ce qu'on ne verra pas aboutir"
+    },
+    "institution": {
+      "nom": "seuil de l'institution",
+      "place": "entre la cité et le territoire",
+      "definition": "passer des gens qu'on rencontre aux institutions qu'on gouverne"
+    }
+  },
+  "niveaux": [
+    {
+      "niveau": 0,
+      "nom": "vide",
+      "definition": "aucune mesure relevée"
+    },
+    {
+      "niveau": 1,
+      "nom": "présent",
+      "definition": "une ou deux mesures"
+    },
+    {
+      "niveau": 2,
+      "nom": "nourri",
+      "definition": "trois mesures ou plus, ou une ou deux mesures structurantes"
+    },
+    {
+      "niveau": 3,
+      "nom": "dominant",
+      "definition": "au moins 8 % des mesures du programme et au moins quatre mesures"
+    }
+  ],
+  "zones": [
+    {
+      "nom": "Transmission",
+      "ligne": "ce qu'on rend possible aux personnes et aux communautés, dans la durée.",
+      "cadrans": [
+        "Tr",
+        "Cu",
+        "Em",
+        "Fe"
+      ],
+      "juge_sur": "la durée",
+      "question": "qu'est-ce que nos enfants en garderont ?",
+      "piege": "la nostalgie, transmettre un passé au lieu de fonder un avenir"
+    },
+    {
+      "nom": "Ambition",
+      "ligne": "le récit, la réforme, le cap du pays.",
+      "cadrans": [
+        "Re",
+        "Fo",
+        "De",
+        "Rf"
+      ],
+      "juge_sur": "le cap",
+      "question": "où allons-nous, et pourquoi ensemble ?",
+      "piege": "le programme-horizon sans adresse, l'utopie qu'on vote et qu'on oublie"
+    },
+    {
+      "nom": "Proximité",
+      "ligne": "le vécu, le guichet, la réparation au plus près.",
+      "cadrans": [
+        "As",
+        "Rg",
+        "Se",
+        "Rc"
+      ],
+      "juge_sur": "la présence et la preuve",
+      "question": "est-ce que cela a changé quelque chose, pour moi, cette année ?",
+      "piege": "le guichet sans politique, mille dossiers traités et aucune règle changée"
+    },
+    {
+      "nom": "Régalien et administration",
+      "ligne": "la machine publique, qui tient et qui protège.",
+      "cadrans": [
+        "Ad",
+        "Ga",
+        "Rh",
+        "Rn"
+      ],
+      "juge_sur": "la compétence et la continuité",
+      "question": "est-ce que cela tient, est-ce que c'est financé, qui le fait tourner ?",
+      "piege": "l'autorité sans projet, gérer le pays comme une entreprise"
+    }
+  ],
+  "cadrans": [
+    {
+      "code": "Tr",
+      "verbe": "Transmettre",
+      "temps": "planifier",
+      "rayon": "citoyen",
+      "zone": "Transmission",
+      "definition": "l'école, ce qu'on lègue",
+      "on_y_range": "école et savoirs, retraites (pacte entre générations), héritage et donations, natalité",
+      "qui_le_porte": "les enseignants et les chefs d'établissement, les parents et leurs associations, les notaires, les partenaires sociaux pour les retraites.",
+      "organismes": "le ministère de l'Éducation nationale et les rectorats ; les communes pour les écoles, les départements pour les collèges, les régions pour les lycées ; l'assurance vieillesse et les régimes complémentaires ; le Conseil d'orientation des retraites.",
+      "quand_il_se_grippe": "des postes d'enseignants non pourvus à la rentrée, des élèves qui sortent sans diplôme, des actifs qui ne croient plus toucher de retraite."
+    },
+    {
+      "code": "Cu",
+      "verbe": "Cultiver",
+      "temps": "planifier",
+      "rayon": "cité",
+      "zone": "Transmission",
+      "definition": "la culture commune, ce qui dure",
+      "on_y_range": "culture commune, patrimoine, laïcité comme culture partagée, sport et arts de proximité",
+      "qui_le_porte": "les bibliothécaires, les animateurs, les clubs sportifs et leurs bénévoles, les artistes, les écoles de musique, les associations de patrimoine.",
+      "organismes": "le ministère de la Culture et ses directions régionales, le ministère des Sports et l'Agence nationale du sport, les communes et intercommunalités qui portent les équipements, la Fondation du patrimoine.",
+      "quand_il_se_grippe": "des équipements fermés ou qu'on n'entretient plus, des clubs qui manquent d'encadrants, un patrimoine qui se dégrade, des fêtes et des rendez-vous communs qui disparaissent."
+    },
+    {
+      "code": "Re",
+      "verbe": "Régénérer",
+      "temps": "planifier",
+      "rayon": "territoire",
+      "zone": "Ambition",
+      "definition": "climat, sols, eau, trente ans",
+      "on_y_range": "climat, énergie à trente ans, eau, sols, biodiversité, agriculture de long terme",
+      "qui_le_porte": "les agriculteurs et les forestiers, les élus des syndicats d'eau et de rivière, les techniciens de l'environnement, les associations naturalistes, les entreprises de l'énergie.",
+      "organismes": "les agences de l'eau, l'Office français de la biodiversité, l'ADEME, les régions et leurs schémas d'aménagement, les chambres d'agriculture, le Haut Conseil pour le climat.",
+      "quand_il_se_grippe": "des nappes qui baissent et des restrictions d'eau chaque été, des sols qui s'artificialisent, des conflits d'usage de l'eau, des récoltes qui décrochent les années sèches."
+    },
+    {
+      "code": "Fo",
+      "verbe": "Fonder",
+      "temps": "planifier",
+      "rayon": "nation",
+      "zone": "Ambition",
+      "definition": "le récit, les institutions, le pays",
+      "on_y_range": "Constitution, régime, droits fondamentaux, nationalité, planification nationale de long terme, appartenance à l'Union, à Schengen, à l'euro, à l'OTAN",
+      "qui_le_porte": "les parlementaires quand ils révisent la Constitution, les juristes, les historiens, les corps intermédiaires, les citoyens quand on les consulte par référendum.",
+      "organismes": "le Parlement réuni en Congrès, le Conseil constitutionnel, le Conseil d'État, le Défenseur des droits, les organismes de prospective de l'État.",
+      "quand_il_se_grippe": "une abstention qui s'installe, des institutions jugées illégitimes, des réformes institutionnelles annoncées et jamais menées, un récit national que plus personne ne sait raconter."
+    },
+    {
+      "code": "Em",
+      "verbe": "Émanciper",
+      "temps": "projeter",
+      "rayon": "citoyen",
+      "zone": "Transmission",
+      "definition": "parcours, formation, autonomie",
+      "on_y_range": "formation, orientation, emploi, autonomie des jeunes, enseignement supérieur",
+      "qui_le_porte": "les conseillers de France Travail et des missions locales, les formateurs, les maîtres d'apprentissage, les enseignants du supérieur, les employeurs.",
+      "organismes": "France Travail, les missions locales, les régions pour la formation professionnelle, France compétences, les universités, les CROUS.",
+      "quand_il_se_grippe": "des jeunes ni en emploi ni en formation, une orientation subie, des formations sans débouché, des étudiants qui renoncent faute de logement."
+    },
+    {
+      "code": "Fe",
+      "verbe": "Fédérer",
+      "temps": "projeter",
+      "rayon": "cité",
+      "zone": "Transmission",
+      "definition": "projets collectifs, mobilisation",
+      "on_y_range": "engagement, associations, coopératives, participation des salariés, mobilisation",
+      "qui_le_porte": "les bénévoles et les dirigeants associatifs, les syndicats, les coopérateurs, les volontaires du service civique, les réservistes.",
+      "organismes": "l'Agence du service civique, les fédérations associatives et sportives, les instances de représentation des salariés dans les entreprises.",
+      "quand_il_se_grippe": "des bénévoles qui s'épuisent, des associations qui ferment faute de relève, un engagement qui ne dure que le temps d'une colère, des salariés tenus à l'écart des décisions qui les concernent."
+    },
+    {
+      "code": "De",
+      "verbe": "Développer",
+      "temps": "projeter",
+      "rayon": "territoire",
+      "zone": "Ambition",
+      "definition": "projet de territoire, mandat",
+      "on_y_range": "logement et aménagement, décentralisation et découpage des collectivités, réindustrialisation locale, plans territoriaux",
+      "qui_le_porte": "les maires et les présidents d'intercommunalité, les urbanistes, les bailleurs sociaux, les promoteurs, les développeurs économiques, les chambres consulaires.",
+      "organismes": "les régions et les intercommunalités, les préfectures, l'Agence nationale de la cohésion des territoires, la Banque des territoires, les organismes HLM, les établissements publics d'aménagement.",
+      "quand_il_se_grippe": "des logements qu'on ne trouve pas ou qu'on ne peut pas payer, des zones d'activité sans emplois, des compétences enchevêtrées que personne ne pilote, des projets qui s'arrêtent au changement de majorité."
+    },
+    {
+      "code": "Rf",
+      "verbe": "Réformer",
+      "temps": "projeter",
+      "rayon": "nation",
+      "zone": "Ambition",
+      "definition": "la loi, la réforme, le programme",
+      "on_y_range": "lois nationales du mandat : fiscalité, travail, protection sociale, réforme de l'État",
+      "qui_le_porte": "les ministres et leurs cabinets, les parlementaires, les partenaires sociaux, les hauts fonctionnaires, les représentants d'intérêts.",
+      "organismes": "le Gouvernement, l'Assemblée nationale et le Sénat, le Conseil d'État pour l'avis sur les projets de loi, le Conseil économique, social et environnemental.",
+      "quand_il_se_grippe": "des lois votées qui attendent leurs décrets d'application, des réformes défaites à l'alternance suivante, une loi qui en empile une autre sans évaluer la précédente."
+    },
+    {
+      "code": "As",
+      "verbe": "Assurer",
+      "temps": "gérer",
+      "rayon": "citoyen",
+      "zone": "Proximité",
+      "definition": "services du quotidien, guichet",
+      "on_y_range": "services du quotidien, accès aux soins, prestations, guichet",
+      "qui_le_porte": "les agents d'accueil, les médecins traitants, les pharmaciens, les facteurs, les secrétaires de mairie, les conseillers France services.",
+      "organismes": "les caisses d'allocations familiales, l'Assurance maladie, France Travail, les mairies, le réseau France services, La Poste.",
+      "quand_il_se_grippe": "des droits qu'on ne réclame pas faute de savoir ou de pouvoir, des démarches en ligne qui excluent, des rendez-vous à plusieurs mois, des guichets qui ferment."
+    },
+    {
+      "code": "Rg",
+      "verbe": "Réguler",
+      "temps": "gérer",
+      "rayon": "cité",
+      "zone": "Proximité",
+      "definition": "vivre ensemble, espace public",
+      "on_y_range": "règles du vivre ensemble, police de proximité, loyers, médias, espace public",
+      "qui_le_porte": "les policiers municipaux et nationaux de terrain, les médiateurs, les gardiens d'immeuble, les bailleurs, les journalistes, les commerçants.",
+      "organismes": "les mairies, au titre du pouvoir de police du maire ; les polices municipales ; les préfectures ; l'Arcom pour les médias ; les observatoires locaux des loyers.",
+      "quand_il_se_grippe": "des incivilités qui deviennent ordinaires, des espaces publics qu'on évite, des loyers qui chassent les habitants, une information à laquelle on ne croit plus."
+    },
+    {
+      "code": "Ad",
+      "verbe": "Administrer",
+      "temps": "gérer",
+      "rayon": "territoire",
+      "zone": "Régalien et administration",
+      "definition": "budgets, compétences, équipements",
+      "on_y_range": "budgets et compétences locales existantes, hôpitaux, équipements, opérateurs publics",
+      "qui_le_porte": "les directeurs généraux des services, les directeurs d'hôpital, les agents territoriaux, les techniciens, les élus chargés des finances.",
+      "organismes": "les collectivités, les agences régionales de santé, les hôpitaux, les chambres régionales des comptes, les opérateurs de transport, d'eau et d'énergie.",
+      "quand_il_se_grippe": "des équipements qui vieillissent faute d'entretien, des services fermés l'été faute de personnel, des budgets votés en retard, des compétences dont plus personne ne sait qui les exerce."
+    },
+    {
+      "code": "Ga",
+      "verbe": "Garantir",
+      "temps": "gérer",
+      "rayon": "nation",
+      "zone": "Régalien et administration",
+      "definition": "régalien, continuité de l'État",
+      "on_y_range": "régalien : budget et dette de l'État, justice, sécurité, frontières, défense nationale, violences faites aux femmes et aux enfants",
+      "qui_le_porte": "les magistrats et les greffiers, les policiers et les gendarmes, les militaires, les douaniers, les agents des finances publiques.",
+      "organismes": "les ministères de l'Intérieur, de la Justice, des Armées, de l'Économie et des Finances ; les juridictions ; la Cour des comptes ; l'Office français de l'immigration et de l'intégration.",
+      "quand_il_se_grippe": "des délais de justice qui s'allongent, des peines prononcées et non exécutées, une charge de la dette qui grossit, des plaintes qui n'aboutissent pas."
+    },
+    {
+      "code": "Se",
+      "verbe": "Secourir",
+      "temps": "réparer",
+      "rayon": "citoyen",
+      "zone": "Proximité",
+      "definition": "urgence sociale, vie chère",
+      "on_y_range": "urgence sociale, vie chère, revalorisations et salaires présentés comme réparation, aide sociale à l'enfance",
+      "qui_le_porte": "les travailleurs sociaux, les bénévoles des associations d'aide, les éducateurs de l'aide sociale à l'enfance, les équipes du 115.",
+      "organismes": "les centres communaux d'action sociale, les départements pour l'aide sociale à l'enfance et le RSA, le Samu social, les associations d'aide alimentaire.",
+      "quand_il_se_grippe": "des files d'attente aux distributions alimentaires, un 115 saturé, des enfants placés sans solution, des aides d'urgence qui deviennent permanentes sans le dire."
+    },
+    {
+      "code": "Rc",
+      "verbe": "Réconcilier",
+      "temps": "réparer",
+      "rayon": "cité",
+      "zone": "Proximité",
+      "definition": "le lien abîmé, la confiance",
+      "on_y_range": "confiance abîmée, discriminations, police et population, amnisties",
+      "qui_le_porte": "les médiateurs, les éducateurs de prévention, les associations de quartier, les responsables des cultes, les délégués du Défenseur des droits.",
+      "organismes": "le Défenseur des droits, les inspections de la police et de la gendarmerie, la délégation interministérielle à la lutte contre le racisme, l'antisémitisme et la haine anti-LGBT, les conseils citoyens.",
+      "quand_il_se_grippe": "des émeutes après un drame, des contrôles vécus comme une humiliation, des communautés qui ne se parlent plus, des plaintes pour discrimination sans suite."
+    },
+    {
+      "code": "Rh",
+      "verbe": "Réhabiliter",
+      "temps": "réparer",
+      "rayon": "territoire",
+      "zone": "Régalien et administration",
+      "definition": "friches, déserts, dette locale",
+      "on_y_range": "déserts médicaux, friches, rénovation, territoires en retard (dont Outre-mer)",
+      "qui_le_porte": "les élus des petites villes et des communes rurales, les bailleurs, les opérateurs de rénovation, les établissements fonciers, les soignants qui s'installent.",
+      "organismes": "l'Agence nationale pour la rénovation urbaine, l'Agence nationale de l'habitat, l'Agence nationale de la cohésion des territoires et ses programmes pour les centres-villes et les petites villes, les établissements publics fonciers, le ministère des Outre-mer.",
+      "quand_il_se_grippe": "des centres-bourgs aux vitrines vides, des friches qu'on ne dépollue pas, des cantons sans médecin, des écarts de niveau de vie qui persistent avec les Outre-mer."
+    },
+    {
+      "code": "Rn",
+      "verbe": "Reconnaître",
+      "temps": "réparer",
+      "rayon": "nation",
+      "zone": "Régalien et administration",
+      "definition": "la faute, la mémoire, la dette",
+      "on_y_range": "mémoire, faute de l'État, indemnisation des victimes, dette au sens moral",
+      "qui_le_porte": "les historiens, les associations de victimes et de mémoire, les avocats, les enseignants.",
+      "organismes": "l'Office national des combattants et des victimes de guerre, les fonds d'indemnisation des victimes (d'infractions, d'accidents médicaux), les Archives nationales.",
+      "quand_il_se_grippe": "des mémoires qui s'opposent, des victimes qui attendent des décennies une reconnaissance, une faute niée puis reconnue trop tard."
+    }
+  ],
+  "diagonales": [
+    {
+      "nom": "le fait divers",
+      "de": "Se",
+      "vers": "Rf",
+      "sens": "d'un cas individuel à la loi, sans passer par la cité ni le territoire",
+      "piege": "la loi de circonstance, l'émotion comme législateur"
+    },
+    {
+      "nom": "l'héritage",
+      "de": "Rn",
+      "vers": "Tr",
+      "sens": "d'une mémoire nationale à ce qui se transmet dans une famille",
+      "piege": "la posture, le passé qui tient lieu de programme"
+    }
+  ]
+}

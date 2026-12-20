@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 732 556" width="732" height="556" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<title>La ligne gérer est une charnière</title>
+<rect width="732" height="556" fill="#f2eee7"/>
+<text x="62" y="28" font-size="15" font-weight="700" fill="#1b1530">La ligne gérer est une charnière</text>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1b1530"/></marker><marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#55546b" fill-opacity=".7"/></marker><marker id="fa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4fd1"/></marker></defs>
+<text transform="translate(46 94.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#55546b">planifier</text>
+<text transform="translate(46 214.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#55546b">projeter</text>
+<text transform="translate(46 320.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#55546b">gérer</text>
+<text transform="translate(46 426.0) rotate(-90)" text-anchor="middle" font-size="11" fill="#55546b">réparer</text>
+<text x="126.0" y="486" text-anchor="middle" font-size="11" fill="#55546b">citoyen</text>
+<text x="276.0" y="486" text-anchor="middle" font-size="11" fill="#55546b">cité</text>
+<text x="440.0" y="486" text-anchor="middle" font-size="11" fill="#55546b">territoire</text>
+<text x="590.0" y="486" text-anchor="middle" font-size="11" fill="#55546b">nation</text>
+<rect x="62" y="52" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="71" y="72" font-size="12" font-weight="700" fill="#1b1530">Transmettre</text>
+<rect x="212" y="52" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="221" y="72" font-size="12" font-weight="700" fill="#1b1530">Cultiver</text>
+<rect x="376" y="52" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="385" y="72" font-size="12" font-weight="700" fill="#1b1530">Régénérer</text>
+<rect x="526" y="52" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="535" y="72" font-size="12" font-weight="700" fill="#1b1530">Fonder</text>
+<rect x="62" y="172" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="71" y="192" font-size="12" font-weight="700" fill="#1b1530">Émanciper</text>
+<rect x="212" y="172" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="221" y="192" font-size="12" font-weight="700" fill="#1b1530">Fédérer</text>
+<rect x="376" y="172" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="385" y="192" font-size="12" font-weight="700" fill="#1b1530">Développer</text>
+<rect x="526" y="172" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="535" y="192" font-size="12" font-weight="700" fill="#1b1530">Réformer</text>
+<rect x="62" y="278" width="128" height="84" rx="3" fill="#1b1530" fill-opacity=".20" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="71" y="298" font-size="12" font-weight="700" fill="#1b1530">Assurer</text>
+<rect x="212" y="278" width="128" height="84" rx="3" fill="#1b1530" fill-opacity=".20" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="221" y="298" font-size="12" font-weight="700" fill="#1b1530">Réguler</text>
+<rect x="376" y="278" width="128" height="84" rx="3" fill="#1b1530" fill-opacity=".20" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="385" y="298" font-size="12" font-weight="700" fill="#1b1530">Administrer</text>
+<rect x="526" y="278" width="128" height="84" rx="3" fill="#1b1530" fill-opacity=".20" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="535" y="298" font-size="12" font-weight="700" fill="#1b1530">Garantir</text>
+<rect x="62" y="384" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="71" y="404" font-size="12" font-weight="700" fill="#1b1530">Secourir</text>
+<rect x="212" y="384" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="221" y="404" font-size="12" font-weight="700" fill="#1b1530">Réconcilier</text>
+<rect x="376" y="384" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="385" y="404" font-size="12" font-weight="700" fill="#1b1530">Réhabiliter</text>
+<rect x="526" y="384" width="128" height="84" rx="3" fill="#1b1530" fill-opacity="0" stroke="#1b1530" stroke-opacity=".5"/>
+<text x="535" y="404" font-size="12" font-weight="700" fill="#1b1530">Reconnaître</text>
+<path d="M358.0 46V472M56 154.0H660" stroke="#1b1530" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="5 4" fill="none"/>
+<text x="62" y="510" font-size="11" fill="#55546b">Chaque case gérer a deux bascules. En noir, vers le haut : quelque chose s'ouvre.</text>
+<text x="62" y="525" font-size="11" fill="#55546b">En gris, vers le bas : quelque chose casse. Le sens n'est pas dans l'événement, il est dans celui qui le lit.</text>
+<path d="M112.0 280L112.0 258" stroke="#1b1530" stroke-width="2" marker-end="url(#fl)"/>
+<path d="M140.0 360L140.0 382" stroke="#55546b" stroke-opacity=".7" stroke-width="2" marker-end="url(#fg)"/>
+<path d="M262.0 280L262.0 258" stroke="#1b1530" stroke-width="2" marker-end="url(#fl)"/>
+<path d="M290.0 360L290.0 382" stroke="#55546b" stroke-opacity=".7" stroke-width="2" marker-end="url(#fg)"/>
+<path d="M426.0 280L426.0 258" stroke="#1b1530" stroke-width="2" marker-end="url(#fl)"/>
+<path d="M454.0 360L454.0 382" stroke="#55546b" stroke-opacity=".7" stroke-width="2" marker-end="url(#fg)"/>
+<path d="M576.0 280L576.0 258" stroke="#1b1530" stroke-width="2" marker-end="url(#fl)"/>
+<path d="M604.0 360L604.0 382" stroke="#55546b" stroke-opacity=".7" stroke-width="2" marker-end="url(#fg)"/>
+<text x="664" y="272" text-anchor="start" font-size="11" font-weight="700" fill="#1b1530">s'ouvre</text>
+<text x="664" y="380" text-anchor="start" font-size="11" font-weight="700" fill="#55546b">casse</text>
+</svg>

@@ -1,0 +1,6 @@
+id,mesure,cadran,second_choix,confiance,structurante,source
+CAN-01,Ouvrir un centre de santé dans le canton qui n'en a plus,Réhabiliter,,3,oui,exemple
+CAN-02,"Faire fonctionner le centre : budget, médecins salariés, convention avec l'agence régionale de santé",Administrer,Développer,2,,exemple
+CAN-03,Associer les soignants et les habitants à la marche du centre,Fédérer,Réguler,1,,exemple
+CAN-04,Garantir le rendez-vous et un transport à la demande pour s'y rendre,Assurer,,3,,exemple
+CAN-05,Inscrire le centre dans un projet de santé du territoire pour le mandat,Développer,,2,,exemple
