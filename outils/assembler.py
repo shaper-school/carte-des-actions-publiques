@@ -22,12 +22,12 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 SKILL = RACINE / "skill" / "carte-des-actions-publiques"
-REFERENCES = ["carte/axes-et-seuils.md", "carte/zones.md", "carte/liminaires.md", "carte/charniere.md", "carte/cadrans.md",
+REFERENCES = ["carte/axes-et-seuils.md", "carte/zones.md", "carte/liminaires.md", "carte/charniere.md", "carte/initiatives.md", "carte/cadrans.md",
               "carte/conventions.md", "carte/niveaux.md", "protocole/format.md", "codes-visuels.md"]
 
 
 TITRES = {"axes-et-seuils": "Deux axes, deux seuils, une règle", "zones": "Les quatre zones",
-          "liminaires": "Les espaces liminaires", "charniere": "La ligne gérer est une charnière", "cadrans": "Les seize cadrans",
+          "liminaires": "Les espaces liminaires", "initiatives": "Les objets et les initiatives traversantes", "charniere": "La ligne gérer est une charnière", "cadrans": "Les seize cadrans",
           "conventions": "Les conventions de pose", "niveaux": "Les niveaux", "format": "Le format des fichiers",
           "codes-visuels": "Les codes visuels communs"}
 
@@ -81,6 +81,7 @@ def dessins():
     subprocess.run([sys.executable, moteur, "--vierge", "--sortie", str(RACINE / "grille-vierge")], check=True)
     ex = RACINE / "exemples" / "canton-sans-medecin"
     subprocess.run([sys.executable, moteur, str(ex / "pose.csv"), "--titre", "Exemple : un canton sans médecin", "--sortie", str(ex)], check=True)
+    shutil.copy(ex / "trajectoires.svg", RACINE / "carte" / "figures" / "trajectoires-exemple.svg")
 
 
 if __name__ == "__main__":

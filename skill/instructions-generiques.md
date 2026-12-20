@@ -19,10 +19,10 @@ Lire la section « Deux axes, deux seuils, une règle », la section « Les seiz
 ## Les étapes
 
 1. **Relever les mesures** du document fourni, une par ligne, avec leur source (document, page, adresse). Une mesure est un acte : une formule sans mesure attachée n'est pas relevée. Ne jamais inventer une mesure ni compléter un document : ce qui n'est pas écrit n'est pas posé.
-2. **Poser chaque mesure** : un cadran (code à deux lettres), un second choix quand on hésite, une confiance de 0 à 3, `HC` pour ce qui est hors carte. Marquer `structurante` une mesure dont le reste dépend, ou que son auteur présente comme centrale.
+2. **Poser chaque mesure** : un cadran (code à deux lettres), un second choix quand on hésite, une confiance de 0 à 3, `HC` pour ce qui est hors carte. Marquer `structurante` une mesure dont le reste dépend, ou que son auteur présente comme centrale. Noter dans `objets` ce que la mesure porte, en quelques mots stables (`santé`, `logement`) : si la personne a ses propres objets, prendre les siens ; sinon, proposer une liste courte et la lui faire valider avant de poser.
 3. **Écrire la pose** en CSV, au format de la section « Le format des fichiers ».
-4. **Calculer et dessiner** : `python3 scripts/grille.py pose.csv --titre "…" --sortie resultats/`. Le script écrit `niveaux.csv`, `grille.svg` et `lecture.md`. Sans Python, appliquer à la main la règle de la section « Les niveaux ».
-5. **Lire la grille** avec la section « Les quatre zones », la section « Deux axes, deux seuils, une règle » et la section « Les espaces liminaires ». D'abord le profil des quatre zones (Transmission, Ambition, Proximité, Régalien et administration) : la part de chacune, le centre de gravité, le piège de la zone dominante, et si cette répartition correspond à la place de celui qui porte les mesures et au moment. Puis les quatre sortes de trous : les vides, les sauts, les cases orphelines, les justifications déplacées ; les cases hautes sans base ; les seuils franchis ou non ; le motif minimum. Le script signale les orphelines et les cases hautes sans base ; les trajets d'une mesure à l'autre, les relais et les passages ne se calculent pas : ils se lisent. Pour une mesure importante, tracer son irradiation de joint en joint et dire où elle s'interrompt. Si le document lie des mesures à l'actualité, lire la ligne gérer avec la section « La ligne gérer est une charnière ».
+4. **Calculer et dessiner** : `python3 scripts/grille.py pose.csv --titre "…" --sortie resultats/`. Le script écrit `niveaux.csv`, `grille.svg` et `lecture.md`, et `trajectoires.svg` quand les objets sont notés. Sans Python, appliquer à la main la règle de la section « Les niveaux ».
+5. **Lire la grille** avec la section « Les quatre zones », la section « Deux axes, deux seuils, une règle » et la section « Les espaces liminaires ». D'abord le profil des quatre zones (Transmission, Ambition, Proximité, Régalien et administration) : la part de chacune, le centre de gravité, le piège de la zone dominante, et si cette répartition correspond à la place de celui qui porte les mesures et au moment. Puis les quatre sortes de trous : les vides, les sauts, les cases orphelines, les justifications déplacées ; les cases hautes sans base ; les seuils franchis ou non ; le motif minimum. Le script signale les orphelines et les cases hautes sans base ; les trajets d'une mesure à l'autre, les relais et les passages ne se calculent pas : ils se lisent. Pour une mesure importante, tracer son irradiation de joint en joint et dire où elle s'interrompt. Si le document lie des mesures à l'actualité, lire la ligne gérer avec la section « La ligne gérer est une charnière ». Si les objets sont notés, lire les trajectoires avec la section « Les objets et les initiatives traversantes » : les initiatives traversantes, et pour chacune la colonne où elle s'interrompt, avec la mesure qui pourrait la combler, proposée comme une question et jamais inventée.
 6. **Rendre** la pose, la grille et la lecture, en commençant par la liste des mesures à relire (confiance 0 ou 1, second choix) : c'est là que la personne doit trancher.
 
 ## Les règles à tenir
@@ -190,6 +190,39 @@ La ligne gérer appartient d'abord à ceux qui exécutent. Ceux qui font la loi 
 ## La question à se poser
 
 Dans ce que je gère, qu'est-ce qui est en train de basculer, et dans quel sens ? Et est-ce moi qui décide du sens, ou l'actualité ?
+
+
+---
+
+# Les objets et les initiatives traversantes
+
+Une grille dit où un ensemble de mesures pèse. Elle ne dit pas si ces mesures se tiennent entre elles. On peut remplir beaucoup de cadrans avec des mesures qui s'ignorent, ou en remplir moins avec des initiatives qui traversent la carte, du guichet jusqu'à la loi, de la réparation jusqu'à ce qu'on laisse. Cette lecture cherche les secondes.
+
+![Les trajectoires de l'exemple](figures/trajectoires-exemple.svg)
+
+## Noter les objets
+
+Un objet est ce qu'une mesure porte : la santé, le logement, l'eau, l'école, la mobilité. On le note dans la colonne `objets` du fichier de pose, en quelques mots ; une mesure peut porter plusieurs objets. Les objets sont libres : celui qui cartographie un plan de mandat, un projet de territoire ou une stratégie d'organisation choisit les siens. Deux précautions suffisent : écrire chaque objet toujours de la même façon, et en garder peu, sept ou huit au plus, pour que les trajectoires restent lisibles.
+
+## Ce que le moteur en tire
+
+Pour chaque objet, le moteur compte les mesures et les cadrans touchés, les colonnes et les temps couverts, et les colonnes sautées. Une **initiative traversante** est un objet qui porte au moins quatre mesures sur au moins trois cadrans. Le moteur retient les trois plus lourdes, en nombre de mesures : ce sont celles que l'auteur des mesures a lui-même chargées.
+
+Une initiative traversante n'est pas une bonne initiative. Elle est une initiative qui se tient sur la carte. Un ensemble court en compte forcément moins ; c'est sa taille, pas sa qualité.
+
+## Lire les trajectoires
+
+Le schéma `trajectoires.svg` montre une grande matrice où tous les objets sont tracés ensemble, en gris clair, et une petite matrice par objet, en couleur. Un point est un cadran touché ; sa taille dit combien de mesures l'objet y pose. Le trait relie les cadrans d'une colonne à la suivante, de gauche à droite et de bas en haut. C'est une convention de dessin, pas un enchaînement voulu par l'auteur.
+
+Quand un objet ne pose rien dans une colonne, **le trait s'interrompt**. On voit alors deux morceaux qui ne se tiennent pas. C'est la règle de la carte, on ne saute pas une colonne, rendue visible. Le morceau qui manque est souvent la mesure à écrire : une initiative qui va de la personne à la loi sans passer par la cité ni le territoire gagne à dire qui, entre les deux, la porte.
+
+Les interruptions se lisent avec les [espaces liminaires](liminaires.md) : un trou dans la colonne cité est un passage d'agrégation qui manque, un trou dans la colonne territoire un passage d'institution.
+
+## Un exemple : les six objets de la présidentielle 2027
+
+Pour lire les vingt programmes de la présidentielle 2027, le studio retient six objets communs, les mêmes pour tous. Cinq viennent de l'électorat : ce sont les cinq sujets le plus souvent jugés déterminants pour le vote dans l'Enquête électorale française d'avril 2026 (Ipsos bva pour le Cevipof, la Fondation Jean-Jaurès et Le Monde), la préservation du système de santé, le pouvoir d'achat, un travail qui paie davantage, l'école et la sécurité des biens et des personnes. Le sixième, le climat, est un choix d'auteur, assumé : la carte a un seuil de génération, et le climat est l'objet qui dit le plus nettement ce qu'un programme fait de ce qu'il ne verra pas aboutir.
+
+Les définitions retenues, le rattachement des 1 291 mesures et les lectures consolidées sont sur le [studio](https://studio.shaper.school/SEB/). Ce sont une illustration de ce que la carte permet, pas une mesure d'opinion. Elles appliquent les mêmes critères à tous, et elles servent si elles aident à voir où une initiative s'interrompt, et à la consolider par la mesure qui manque.
 
 
 ---
@@ -505,10 +538,13 @@ Le fichier de pose est un tableau CSV, une mesure par ligne. Un tableur l'écrit
 | `confiance` | non | de 0 (doute fort) à 3 (sûr) |
 | `structurante` | non | `oui` si la mesure structure l'ensemble (voir les niveaux) |
 | `source` | non | d'où vient la mesure : document, page, adresse |
+| `objets` | non | ce que la mesure porte, en quelques mots ; plusieurs objets séparés par un point-virgule (`santé ; mobilités`). Voir les objets et les initiatives traversantes |
 
 Un modèle vide : `modele-pose.csv`.
 
-Le moteur écrit trois fichiers : `niveaux.csv` (le niveau de chaque cadran et son nombre de mesures), `grille.svg` (la grille, aux codes visuels communs) et `lecture.md` (les zones, les vides, les seuils, le motif minimum et les mesures à relire).
+Le moteur écrit trois fichiers : `niveaux.csv` (le niveau de chaque cadran et son nombre de mesures), `grille.svg` (la grille, aux codes visuels communs) et `lecture.md` (les zones, les vides, les seuils, le motif minimum et les mesures à relire). Quand la colonne `objets` est remplie, il écrit aussi `trajectoires.svg`, et la lecture gagne une section sur les objets et les initiatives traversantes.
+
+Si la pose est écrite avec le point-virgule comme séparateur de colonnes, mettez la case `objets` entre guillemets, ou séparez les objets par une barre verticale (`santé | mobilités`).
 
 Les codes des seize cadrans :
 
@@ -536,5 +572,8 @@ Pour que toutes les grilles se ressemblent, et qu'un lecteur passe de l'une à l
 - **Textes.** Le titre énonce le constat avec son chiffre. Une légende de deux lignes au plus. La source en pied.
 - **Thèmes.** Des couleurs qui tiennent en clair et en sombre.
 
-Valeurs de référence : fond `#f2eee7`, encre `#1b1530`, encre douce `#55546b`, accent `#1f4fd1`, vert `#3f7d5a`, rouge `#a8554c`.
+Valeurs de référence : fond blanc `#ffffff`, pour que les schémas s'impriment sans teinte, encre `#1b1530`, encre douce `#55546b`, accent `#1f4fd1`, vert `#3f7d5a`, rouge `#a8554c`.
+
+
+**Les trajectoires des objets.** Une couleur par objet, toujours dans le même ordre : bleu `#257de0`, orange `#f47230`, vert d'eau `#00b894`, jaune `#f2a600`, rose `#ee7fac`, vert `#008a17`, violet `#6a4ce2`, rouge `#ec4647`. Au-delà de huit objets, les suivants restent gris. Dans la grande matrice, tous les tracés sont gris clair (`#c4c4c4`) : la couleur est réservée aux petites matrices, une par objet.
 

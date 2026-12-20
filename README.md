@@ -9,7 +9,7 @@ Ce dépôt publie la carte, dite carte SEB, et son protocole, en accès libre : 
 ## Commencer
 
 1. **Imprimer** [la grille vierge](grille-vierge/grille-vierge.pdf).
-2. **Lire la carte** : [deux axes, deux seuils, une règle](carte/axes-et-seuils.md), puis [les quatre zones](carte/zones.md). Pour aller plus loin : [les espaces liminaires](carte/liminaires.md), ce qui relie deux cases, et [la ligne gérer](carte/charniere.md), où l'actualité entre dans la grille.
+2. **Lire la carte** : [deux axes, deux seuils, une règle](carte/axes-et-seuils.md), puis [les quatre zones](carte/zones.md). Pour aller plus loin : [les espaces liminaires](carte/liminaires.md), ce qui relie deux cases, [la ligne gérer](carte/charniere.md), où l'actualité entre dans la grille, et [les initiatives traversantes](carte/initiatives.md), ce qui se tient d'un bout à l'autre de la carte.
 3. **Garder sous la main** [les seize cadrans](carte/cadrans.md) et [les conventions de pose](carte/conventions.md).
 4. **Cartographier** en cinq gestes, avec un exemple pas à pas : [le protocole](protocole/cartographier.md).
 
@@ -20,7 +20,7 @@ Ce dépôt publie la carte, dite carte SEB, et son protocole, en accès libre : 
 | [`carte/`](carte/) | les axes et les seuils, les zones et leurs pièges, les espaces liminaires, la charnière de la ligne gérer, les seize fiches, les conventions, les niveaux, les schémas de lecture, et la carte en données (`carte.json`) |
 | [`protocole/`](protocole/) | cartographier en cinq gestes, le format des fichiers, un modèle vide |
 | [`grille-vierge/`](grille-vierge/) | la grille à imprimer (PDF) et à dessiner (SVG) |
-| [`moteur/`](moteur/) | un petit programme qui calcule les niveaux, dessine la grille et écrit une première lecture à partir d'une pose : profil des zones, vides, seuils, cases orphelines et cases sans base |
+| [`moteur/`](moteur/) | un petit programme qui calcule les niveaux, dessine la grille et écrit une première lecture à partir d'une pose : profil des zones, vides, seuils, cases orphelines et cases sans base, et, si les objets sont notés, les trajectoires et les initiatives traversantes |
 | [`exemples/`](exemples/) | un canton sans médecin, posé de bout en bout |
 | [`skill/`](skill/) | les instructions qui ont servi à la lecture des programmes de 2027, publiées pour que cette lecture puisse être refaite et contestée |
 | [`codes-visuels.md`](codes-visuels.md) | les règles de dessin communes à toutes les grilles |
@@ -41,7 +41,7 @@ Dans cette version, cette carte est comme un pèse-personne : elle vous donne un
 
 Les frontières entre cadrans se discutent : voir [`CONTRIBUER.md`](CONTRIBUER.md). Les changements sont datés dans [`JOURNAL.md`](JOURNAL.md).
 
-Pour citer : *La carte des Actions Publiques, Anuhi Lou, studio.shaper.school/SEB, version 0.1.*
+Pour citer : *La carte des Actions Publiques, Anuhi Lou, studio.shaper.school/SEB, version 0.2.*
 
 Textes, carte et données sous licence **CC BY-NC 4.0** ; code sous licence **PolyForm Noncommercial 1.0.0**. Réutilisation libre hors usage commercial, en citant la source : voir [`LICENCE.md`](LICENCE.md). Pour un usage commercial, hello@shaper.school.
 

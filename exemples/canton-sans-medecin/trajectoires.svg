@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 722 390" width="722" height="390" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<title>Exemple : un canton sans médecin</title>
+<rect width="722" height="390" fill="#ffffff"/>
+<text x="40" y="26" font-size="14" font-weight="700" fill="#1b1530">Exemple : un canton sans médecin</text>
+<rect x="40.0" y="68.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="109.0" y="68.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="187.0" y="68.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="256.0" y="68.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="40.0" y="146.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="109.0" y="146.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="187.0" y="146.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="256.0" y="146.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="40.0" y="215.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="109.0" y="215.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="187.0" y="215.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="256.0" y="215.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="40.0" y="284.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="109.0" y="284.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="187.0" y="284.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="256.0" y="284.0" width="66" height="66" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<text transform="translate(30 101.0) rotate(-90)" text-anchor="middle" font-size="10" fill="#55546b">planifier</text>
+<text transform="translate(30 179.0) rotate(-90)" text-anchor="middle" font-size="10" fill="#55546b">projeter</text>
+<text transform="translate(30 248.0) rotate(-90)" text-anchor="middle" font-size="10" fill="#55546b">gérer</text>
+<text transform="translate(30 317.0) rotate(-90)" text-anchor="middle" font-size="10" fill="#55546b">réparer</text>
+<text x="73.0" y="366.0" text-anchor="middle" font-size="10" fill="#55546b">citoyen</text>
+<text x="142.0" y="366.0" text-anchor="middle" font-size="10" fill="#55546b">cité</text>
+<text x="220.0" y="366.0" text-anchor="middle" font-size="10" fill="#55546b">territoire</text>
+<text x="289.0" y="366.0" text-anchor="middle" font-size="10" fill="#55546b">nation</text>
+<line x1="70.5" y1="245.5" x2="139.5" y2="176.5" stroke="#c4c4c4" stroke-width="2" stroke-linecap="round"/>
+<line x1="139.5" y1="176.5" x2="217.5" y2="314.5" stroke="#c4c4c4" stroke-width="2" stroke-linecap="round"/>
+<line x1="217.5" y1="314.5" x2="217.5" y2="245.5" stroke="#c4c4c4" stroke-width="2" stroke-linecap="round"/>
+<line x1="217.5" y1="245.5" x2="217.5" y2="176.5" stroke="#c4c4c4" stroke-width="2" stroke-linecap="round"/>
+<circle cx="70.5" cy="245.5" r="3.8" fill="#c4c4c4"/>
+<circle cx="139.5" cy="176.5" r="3.8" fill="#c4c4c4"/>
+<circle cx="217.5" cy="314.5" r="3.8" fill="#c4c4c4"/>
+<circle cx="217.5" cy="245.5" r="3.8" fill="#c4c4c4"/>
+<circle cx="217.5" cy="176.5" r="3.8" fill="#c4c4c4"/>
+<circle cx="142.0" cy="179.0" r="3.8" fill="#c4c4c4"/>
+<circle cx="75.5" cy="250.5" r="3.8" fill="#c4c4c4"/>
+<text x="356" y="62" font-size="10" font-weight="700" fill="#1b1530">santé (initiative)</text>
+<rect x="356.0" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="374.5" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="397.5" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="416.0" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="356.0" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="374.5" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="397.5" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="416.0" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="356.0" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="374.5" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="397.5" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="416.0" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="356.0" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="374.5" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="397.5" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="416.0" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<line x1="364.5" y1="118.0" x2="383.0" y2="99.5" stroke="#257de0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="383.0" y1="99.5" x2="406.0" y2="136.5" stroke="#257de0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="406.0" y1="136.5" x2="406.0" y2="118.0" stroke="#257de0" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="406.0" y1="118.0" x2="406.0" y2="99.5" stroke="#257de0" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="364.5" cy="118.0" r="2.4" fill="#257de0"/>
+<circle cx="383.0" cy="99.5" r="2.4" fill="#257de0"/>
+<circle cx="406.0" cy="136.5" r="2.4" fill="#257de0"/>
+<circle cx="406.0" cy="118.0" r="2.4" fill="#257de0"/>
+<circle cx="406.0" cy="99.5" r="2.4" fill="#257de0"/>
+<text x="356" y="156" font-size="9" fill="#55546b">5 mesures</text>
+<text x="478" y="62" font-size="10" font-weight="700" fill="#1b1530">participation</text>
+<rect x="478.0" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="496.5" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="519.5" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="538.0" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="478.0" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="496.5" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="519.5" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="538.0" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="478.0" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="496.5" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="519.5" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="538.0" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="478.0" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="496.5" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="519.5" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="538.0" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<circle cx="505.0" cy="99.5" r="2.4" fill="#f47230"/>
+<text x="478" y="156" font-size="9" fill="#55546b">1 mesure</text>
+<text x="600" y="62" font-size="10" font-weight="700" fill="#1b1530">mobilités</text>
+<rect x="600.0" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="618.5" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="641.5" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="660.0" y="68.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="600.0" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="618.5" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="641.5" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="660.0" y="91.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="600.0" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="618.5" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="641.5" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="660.0" y="109.5" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="600.0" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="618.5" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="641.5" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<rect x="660.0" y="128.0" width="17" height="17" rx="2" fill="none" stroke="#1b1530" stroke-opacity=".35"/>
+<circle cx="608.5" cy="118.0" r="2.4" fill="#00b894"/>
+<text x="600" y="156" font-size="9" fill="#55546b">1 mesure</text>
+</svg>

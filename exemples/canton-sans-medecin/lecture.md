@@ -57,6 +57,20 @@ Mesures posées avec une confiance faible ou un second choix : les frontières �
 - CAN-02 Faire fonctionner le centre : budget, médecins salariés, convention avec l'agence régionale de santé : Administrer, second choix Développer, confiance 2.
 - CAN-03 Associer les soignants et les habitants à la marche du centre : Fédérer, second choix Réguler, confiance 1.
 
+## Les objets et les initiatives traversantes
+
+| objet | mesures | cadrans | colonnes | temps | colonne sautée |
+| --- | --- | --- | --- | --- | --- |
+| santé | 5 | 5 | citoyen, cité, territoire | 3 | aucune |
+| participation | 1 | 1 | cité | 1 | aucune |
+| mobilités | 1 | 1 | citoyen | 1 | aucune |
+
+Initiatives traversantes (au moins quatre mesures sur au moins trois cadrans), de la plus lourde à la moins lourde :
+
+- **santé** : 5 mesures sur 5 cadrans, de la colonne citoyen à la colonne territoire ; elle se tient sans interruption.
+
+Le trait des trajectoires relie les cadrans d'une colonne à la suivante, de gauche à droite et de bas en haut : c'est une convention de dessin, pas un enchaînement. Il s'interrompt quand une colonne manque.
+
 ---
 
 La grille montre une forme, pas une valeur. Elle dit où une mesure porte, dans la société et dans le temps ; elle ne dit pas si elle est bonne.

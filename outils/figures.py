@@ -17,7 +17,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 RACINE = Path(__file__).resolve().parent.parent
-ENCRE, FOND, DOUX, ACCENT = "#1b1530", "#f2eee7", "#55546b", "#1f4fd1"
+ENCRE, FOND, DOUX, ACCENT = "#1b1530", "#ffffff", "#55546b", "#1f4fd1"
 POLICE = 'font-family="Helvetica Neue, Helvetica, Arial, sans-serif"'
 
 L, H, E, S = 128, 84, 22, 14          # cadran, espace entre cadrans (place des joints), écart des seuils

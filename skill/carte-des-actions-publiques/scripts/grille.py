@@ -12,6 +12,7 @@ le niveau de chaque cadran, dessine la grille et écrit une première lecture.
 Aucune dépendance : Python 3.8 ou plus suffit.
 """
 import argparse
+import re
 import csv
 import json
 import sys
@@ -20,7 +21,10 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 ICI = Path(__file__).resolve().parent
-ENCRE, FOND, DOUX, ACCENT = "#1b1530", "#f2eee7", "#55546b", "#1f4fd1"
+ENCRE, FOND, DOUX, ACCENT = "#1b1530", "#ffffff", "#55546b", "#1f4fd1"
+# Une couleur par objet, toujours dans le même ordre ; au-delà de huit objets, les suivants restent gris.
+COULEURS = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+GRIS_TRACE = "#c4c4c4"
 OPACITES = [0, .07, .20, .42]   # vide, présent, nourri, dominant
 OUI = {"oui", "o", "1", "x", "vrai", "yes", "y"}
 
@@ -54,7 +58,7 @@ def reconnaitre(valeur, carte):
 # ---------------------------------------------------------------- la pose
 
 def lire_pose(chemin, carte):
-    """Lit le CSV de pose. Colonnes reconnues : id, mesure, cadran, second_choix, confiance, structurante, source.
+    """Lit le CSV de pose. Colonnes reconnues : id, mesure, cadran, second_choix, confiance, structurante, source, objets.
     Seule la colonne cadran est obligatoire ; le séparateur (virgule ou point-virgule) est détecté."""
     texte = Path(chemin).read_text(encoding="utf-8-sig")
     dialecte = csv.Sniffer().sniff(texte.splitlines()[0], delimiters=",;\t")
@@ -78,7 +82,8 @@ def lire_pose(chemin, carte):
             continue
         mesures.append({"id": l.get("id") or f"M-{len(mesures) + 1:02d}", "mesure": l.get("mesure", ""), "cadran": code,
                         "second_choix": second, "confiance": confiance,
-                        "structurante": l.get("structurante", "").lower() in OUI, "source": l.get("source", "")})
+                        "structurante": l.get("structurante", "").lower() in OUI, "source": l.get("source", ""),
+                        "objets": [o.strip() for o in re.split(r"[;|/]", l.get("objets", "")) if o.strip()]})
     if erreurs:
         sys.exit("La pose contient des erreurs :\n  " + "\n  ".join(erreurs))
     return mesures
@@ -244,6 +249,119 @@ def svg_grille(carte, niv=None, titre="", vierge=False):
     return "\n".join(o)
 
 
+# ---------------------------------------------------------------- les objets et les initiatives traversantes
+
+def objets_de(mesures, carte):
+    """Pour chaque objet noté dans la pose : les cadrans touchés (avec leur nombre de mesures), les colonnes, les temps
+    et les colonnes sautées. Une initiative traversante porte au moins quatre mesures sur au moins trois cadrans ;
+    on retient les trois plus lourdes. Les mesures hors carte ne comptent pas."""
+    place = {c["code"]: (i // 4, i % 4) for i, c in enumerate(carte["cadrans"])}
+    ordre, res = [], {}
+    for m in mesures:
+        for o in m["objets"]:
+            if o not in res:
+                ordre.append(o)
+                res[o] = {"mesures": [], "cadrans": {}}
+            if m["cadran"] != "HC":
+                res[o]["mesures"].append(m["id"])
+                res[o]["cadrans"][m["cadran"]] = res[o]["cadrans"].get(m["cadran"], 0) + 1
+    for o, d in res.items():
+        cols = sorted({place[c][1] for c in d["cadrans"]})
+        d["colonnes"] = cols
+        d["temps"] = sorted({place[c][0] for c in d["cadrans"]})
+        d["sautees"] = [k for k in range(cols[0], cols[-1] + 1) if k not in cols] if cols else []
+    lourdes = sorted([o for o in ordre if len(res[o]["mesures"]) >= 4 and len(res[o]["cadrans"]) >= 3],
+                     key=lambda o: (-len(res[o]["mesures"]), -len(res[o]["cadrans"])))
+    return ordre, res, lourdes[:3]
+
+
+def lecture_objets(ordre, res, initiatives, carte):
+    rayons = [r["nom"] for r in carte["rayons"]]
+    o = ["## Les objets et les initiatives traversantes", "",
+         "| objet | mesures | cadrans | colonnes | temps | colonne sautée |", "| --- | --- | --- | --- | --- | --- |"]
+    for k in ordre:
+        d = res[k]
+        cols = ", ".join(rayons[c] for c in d["colonnes"]) or "aucune"
+        o.append(f"| {k} | {len(d['mesures'])} | {len(d['cadrans'])} | {cols} | {len(d['temps'])} | "
+                 f"{', '.join(rayons[c] for c in d['sautees']) or 'aucune'} |")
+    o.append("")
+    if initiatives:
+        o += ["Initiatives traversantes (au moins quatre mesures sur au moins trois cadrans), de la plus lourde à la moins lourde :", ""]
+        for k in initiatives:
+            d = res[k]
+            etat = ("elle se tient sans interruption" if not d["sautees"]
+                    else "elle s'interrompt : rien dans la colonne " + ", ".join(rayons[c] for c in d["sautees"]))
+            o.append(f"- **{k}** : {len(d['mesures'])} mesures sur {len(d['cadrans'])} cadrans, de la colonne "
+                     f"{rayons[d['colonnes'][0]]} à la colonne {rayons[d['colonnes'][-1]]} ; {etat}.")
+    else:
+        o.append("Aucun objet ne porte encore quatre mesures sur trois cadrans : pas d'initiative traversante.")
+    o += ["", "Le trait des trajectoires relie les cadrans d'une colonne à la suivante, de gauche à droite et de bas en haut : "
+          "c'est une convention de dessin, pas un enchaînement. Il s'interrompt quand une colonne manque.", ""]
+    return "\n".join(o)
+
+
+def svg_trajectoires(carte, ordre, res, initiatives, titre=""):
+    """Une grande matrice où tous les objets sont tracés en gris clair, et une petite matrice par objet, en couleur.
+    Un point par cadran touché, sa taille selon le nombre de mesures ; un trait seulement entre colonnes voisines."""
+    place = {c["code"]: (i // 4, i % 4) for i, c in enumerate(carte["cadrans"])}
+    f = 'font-family="Helvetica Neue, Helvetica, Arial, sans-serif"'
+
+    def grille(x0, y0, s, g, marges=False):
+        sp = g * 3
+        x = lambda c: x0 + c * (s + g) + (sp if c > 1 else 0)
+        y = lambda r: y0 + r * (s + g) + (sp if r > 0 else 0)
+        o = []
+        for (r, c) in place.values():
+            o.append(f'<rect x="{x(c):.1f}" y="{y(r):.1f}" width="{s}" height="{s}" rx="2" fill="none" stroke="{ENCRE}" stroke-opacity=".35"/>')
+        if marges:
+            for k, t in enumerate(carte["temps"]):
+                o.append(f'<text transform="translate({x0 - 10} {y(k) + s / 2:.1f}) rotate(-90)" text-anchor="middle" font-size="10" fill="{DOUX}">{t["nom"]}</text>')
+            for k, r in enumerate(carte["rayons"]):
+                o.append(f'<text x="{x(k) + s / 2:.1f}" y="{y(3) + s + 16:.1f}" text-anchor="middle" font-size="10" fill="{DOUX}">{r["nom"]}</text>')
+        return o, (lambda code: (x(place[code][1]) + s / 2, y(place[code][0]) + s / 2))
+
+    def trace(cadrans, centre, couleur, epais, rmin, rmax, decal=0.0):
+        codes = sorted(cadrans, key=lambda c: (place[c][1], -place[c][0]))
+        pts = [(centre(c)[0] + decal, centre(c)[1] + decal) for c in codes]
+        o = []
+        for i in range(1, len(codes)):
+            if place[codes[i]][1] - place[codes[i - 1]][1] > 1:
+                continue
+            o.append(f'<line x1="{pts[i-1][0]:.1f}" y1="{pts[i-1][1]:.1f}" x2="{pts[i][0]:.1f}" y2="{pts[i][1]:.1f}" stroke="{couleur}" stroke-width="{epais}" stroke-linecap="round"/>')
+        for c, (px, py) in zip(codes, pts):
+            r = min(rmin + cadrans[c] * (rmax - rmin) / 8, rmax)
+            o.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{r:.1f}" fill="{couleur}"/>')
+        return o
+
+    S, s = 66, 17
+    nb = len(ordre)
+    rangs = (nb + 2) // 3
+    larg = 40 + 4 * S + 12 + 40 + 3 * (4 * s + 14 + 40)
+    haut = max(40 + 4 * S + 9 + 9 + 40, 40 + rangs * (4 * s + 14 + 44)) + (28 if titre else 0)
+    y0 = 40 + (28 if titre else 0)
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {larg} {haut}" width="{larg}" height="{haut}" {f}>',
+           f'<title>{escape(titre or "Trajectoires des objets")}</title>', f'<rect width="{larg}" height="{haut}" fill="{FOND}"/>']
+    if titre:
+        out.append(f'<text x="40" y="26" font-size="14" font-weight="700" fill="{ENCRE}">{escape(titre)}</text>')
+    g, centre = grille(40, y0, S, 3, marges=True)
+    out += g
+    for i, k in enumerate(ordre):
+        out += trace(res[k]["cadrans"], centre, GRIS_TRACE, 2, 3, 9, decal=(i - (nb - 1) / 2) * 2.5)
+    xs = 40 + 4 * S + 12 + 40
+    for i, k in enumerate(ordre):
+        col, rg = i % 3, i // 3
+        x0, yy = xs + col * (4 * s + 14 + 40), y0 + rg * (4 * s + 14 + 44)
+        couleur = COULEURS[i] if i < len(COULEURS) else DOUX
+        marque = " (initiative)" if k in initiatives else ""
+        out.append(f'<text x="{x0}" y="{yy - 6}" font-size="10" font-weight="700" fill="{ENCRE}">{escape(k)}{marque}</text>')
+        gg, cc = grille(x0, yy, s, 1.5)
+        out += gg
+        out += trace(res[k]["cadrans"], cc, couleur, 1.8, 2, 5)
+        out.append(f'<text x="{x0}" y="{yy + 4 * s + 14 + 6}" font-size="9" fill="{DOUX}">{len(res[k]["mesures"])} mesure{"s" if len(res[k]["mesures"]) > 1 else ""}</text>')
+    out.append("</svg>")
+    return "\n".join(out)
+
+
 # ---------------------------------------------------------------- l'entrée
 
 def main():
@@ -275,8 +393,17 @@ def main():
             n = niv[c["code"]]
             w.writerow([c["code"], c["verbe"], c["temps"], c["rayon"], c.get("zone", ""), n["nombre"], n["niveau"], carte["niveaux"][n["niveau"]]["nom"]])
     (sortie / "grille.svg").write_text(svg_grille(carte, niv, titre), encoding="utf-8")
-    (sortie / "lecture.md").write_text(lecture(mesures, niv, total, carte, titre), encoding="utf-8")
-    print(f"Écrit dans {sortie} : niveaux.csv, grille.svg, lecture.md")
+    texte = lecture(mesures, niv, total, carte, titre)
+    ecrits = ["niveaux.csv", "grille.svg", "lecture.md"]
+    ordre, res, initiatives = objets_de(mesures, carte)
+    if ordre:
+        fin = "---\n\nLa grille montre une forme"
+        bloc = lecture_objets(ordre, res, initiatives, carte) + "\n"
+        texte = texte.replace(fin, bloc + fin, 1) if fin in texte else texte + "\n" + bloc
+        (sortie / "trajectoires.svg").write_text(svg_trajectoires(carte, ordre, res, initiatives, titre), encoding="utf-8")
+        ecrits.append("trajectoires.svg")
+    (sortie / "lecture.md").write_text(texte, encoding="utf-8")
+    print(f"Écrit dans {sortie} : " + ", ".join(ecrits))
 
 
 if __name__ == "__main__":
